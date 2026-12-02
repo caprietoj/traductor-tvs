@@ -109,3 +109,7 @@ src/
 ## Privacidad
 
 El audio se procesa localmente (Web Speech API). Solo el texto se envía al proxy de traducción. El historial es solo de sesión y se limpia al recargar o con el botón 🗑️.
+
+## Licencia
+
+Distribuido bajo la licencia [MIT](LICENSE).

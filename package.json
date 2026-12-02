@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Traductor TVS - traducción de conversaciones en tiempo real (español <-> inglés)",
+  "license": "MIT",
   "scripts": {
     "dev": "concurrently -k \"vite\" \"node --watch server/index.js\"",
     "dev:client": "vite",
